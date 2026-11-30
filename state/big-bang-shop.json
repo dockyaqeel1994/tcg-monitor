@@ -50,7 +50,7 @@
  "one-piece-extra-booster-box-eb-05-booster-box": {
   "title": "One Piece: Extra Booster Box (EB-05) - Booster Box",
   "price": 5999.0,
-  "available": true,
+  "available": false,
   "url": "https://bigbangshop.co.za/products/one-piece-extra-booster-box-eb-05-booster-box"
  },
  "s-h-figuarts-one-piece-boa-hancock-marineford": {
@@ -205,7 +205,7 @@
  },
  "s-h-figuarts-one-piece-monkey-d-luffy-netflix-series": {
   "title": "S.H.Figuarts - One Piece: Monkey.D.Luffy (Netflix Series)",
-  "price": 1299.0,
+  "price": 599.0,
   "available": true,
   "url": "https://bigbangshop.co.za/products/s-h-figuarts-one-piece-monkey-d-luffy-netflix-series"
  },

@@ -1,8 +1,8 @@
 {
  "one-piece-card-game-booster-pack-op-17": {
   "title": "One Piece Card Game: Booster Pack (OP-17)",
-  "price": 140.0,
-  "available": false,
+  "price": 170.0,
+  "available": true,
   "url": "https://sealed.aniware.co.za/products/one-piece-card-game-booster-pack-op-17"
  },
  "one-piece-card-game-double-pack-set-dp-11": {
@@ -10,5 +10,11 @@
   "price": 450.0,
   "available": false,
   "url": "https://sealed.aniware.co.za/products/one-piece-card-game-double-pack-set-dp-11"
+ },
+ "one-piece-card-game-extra-booster-pack-eb-05": {
+  "title": "One Piece Card Game: Extra Booster Pack (EB-05)",
+  "price": 180.0,
+  "available": true,
+  "url": "https://sealed.aniware.co.za/products/one-piece-card-game-extra-booster-pack-eb-05"
  }
 }
