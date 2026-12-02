@@ -1,4 +1,10 @@
 {
+ "marshall-d-teach-op-16-119-sec": {
+  "title": "Marshall.D.Teach OP-16-119 SEC",
+  "price": 400.0,
+  "available": true,
+  "url": "https://armchairgenerals.co.za/products/marshall-d-teach-op-16-119-sec"
+ },
  "one-piece-card-game-booster-box-op-17": {
   "title": "One Piece Card Game: Booster Box (OP-17)",
   "price": 8500.0,
@@ -44,7 +50,7 @@
  "one-piece-card-game-illustration-box-ib-08": {
   "title": "One Piece Card Game: Illustration Box Vol. 8 (IB-08)",
   "price": 1200.0,
-  "available": false,
+  "available": true,
   "url": "https://armchairgenerals.co.za/products/one-piece-card-game-illustration-box-ib-08"
  },
  "one-piece-card-game-premium-card-collection-live-action-straw-hat-crew": {
