@@ -1,14 +1,14 @@
 {
  "one-piece-heavy-point-chopper-15-cm-action-figure": {
   "title": "One Piece: Heavy Point Chopper 15 cm Action Figure",
-  "price": 599.0,
+  "price": 399.0,
   "available": true,
   "url": "https://bigbangshop.co.za/products/one-piece-heavy-point-chopper-15-cm-action-figure"
  },
  "one-piece-sanji-15-cm-action-figure": {
   "title": "One Piece: Sanji 15 cm Action Figure",
-  "price": 599.0,
-  "available": true,
+  "price": 399.0,
+  "available": false,
   "url": "https://bigbangshop.co.za/products/one-piece-sanji-15-cm-action-figure"
  },
  "one-piece-ultimate-legends-roronoa-zoro-12cm-action-figure": {
@@ -31,13 +31,13 @@
  },
  "one-piece-monkey-d-luffy-30cm-figure": {
   "title": "One Piece: Monkey D. Luffy 30cm Figure",
-  "price": 299.0,
+  "price": 199.0,
   "available": true,
   "url": "https://bigbangshop.co.za/products/one-piece-monkey-d-luffy-30cm-figure"
  },
  "one-piece-roronoa-zoro-30cm-figure": {
   "title": "One Piece: Roronoa Zoro 30cm Figure",
-  "price": 299.0,
+  "price": 199.0,
   "available": true,
   "url": "https://bigbangshop.co.za/products/one-piece-roronoa-zoro-30cm-figure"
  },
@@ -67,19 +67,19 @@
  },
  "one-piece-straw-hat-showdown-mini-figures-5-pack": {
   "title": "One Piece: Straw Hat Showdown Mini Figures (5 Pack)",
-  "price": 549.0,
+  "price": 299.0,
   "available": true,
   "url": "https://bigbangshop.co.za/products/one-piece-straw-hat-showdown-mini-figures-5-pack"
  },
  "one-piece-monkey-d-luffy-15-cm-action-figure": {
   "title": "One Piece:  Monkey D. Luffy 15 cm Action Figure",
-  "price": 599.0,
+  "price": 399.0,
   "available": true,
   "url": "https://bigbangshop.co.za/products/one-piece-monkey-d-luffy-15-cm-action-figure"
  },
  "one-piece-going-merry-ship": {
   "title": "One Piece: Going Merry Ship",
-  "price": 899.0,
+  "price": 499.0,
   "available": true,
   "url": "https://bigbangshop.co.za/products/one-piece-going-merry-ship"
  },
