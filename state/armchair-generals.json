@@ -1,9 +1,15 @@
 {
- "jewelry-bonney-secret-rare-foil-legacy-of-the-master-op-12": {
-  "title": "Jewelry Bonney (Secret Rare Foil) [Legacy of the Master: OP-12]",
+ "jewelry-bonney-118-op12-legacy-of-the-master-op12-copy": {
+  "title": "Jewelry Bonney (118) (JP) - OP12: Legacy of the Master (OP12)",
+  "price": 200.0,
+  "available": true,
+  "url": "https://armchairgenerals.co.za/products/jewelry-bonney-118-op12-legacy-of-the-master-op12-copy"
+ },
+ "jewelry-bonney-118-op12-legacy-of-the-master-op12": {
+  "title": "Jewelry Bonney (118) - OP12: Legacy of the Master (OP12)",
   "price": 150.0,
-  "available": false,
-  "url": "https://armchairgenerals.co.za/products/jewelry-bonney-secret-rare-foil-legacy-of-the-master-op-12"
+  "available": true,
+  "url": "https://armchairgenerals.co.za/products/jewelry-bonney-118-op12-legacy-of-the-master-op12"
  },
  "marshall-d-teach-op-16-119-sec": {
   "title": "Marshall.D.Teach OP-16-119 SEC",
@@ -14,13 +20,13 @@
  "one-piece-card-game-booster-box-op-17": {
   "title": "One Piece Card Game: Booster Box (OP-17)",
   "price": 8500.0,
-  "available": false,
+  "available": true,
   "url": "https://armchairgenerals.co.za/products/one-piece-card-game-booster-box-op-17"
  },
  "one-piece-card-game-booster-box-op-18": {
   "title": "One Piece Card Game: Booster Box (OP-18)",
   "price": 4500.0,
-  "available": true,
+  "available": false,
   "url": "https://armchairgenerals.co.za/products/one-piece-card-game-booster-box-op-18"
  },
  "one-piece-card-game-booster-box-op-19": {
@@ -98,7 +104,7 @@
  "one-piece-tcg-set-sail-deck-set": {
   "title": "One Piece TCG: Set Sail Deck Set",
   "price": 850.0,
-  "available": true,
+  "available": false,
   "url": "https://armchairgenerals.co.za/products/one-piece-tcg-set-sail-deck-set"
  }
 }
