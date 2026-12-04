@@ -1,15 +1,15 @@
 {
- "https://www.slidegaming.co.za/product/one-piece-tcg-extra-booster-pack-eb-05/": {
-  "title": "One Piece TCG: Extra Booster Pack (EB-05) \u2013 December Restock",
-  "price": 235.0,
-  "available": true,
-  "url": "https://www.slidegaming.co.za/product/one-piece-tcg-extra-booster-pack-eb-05/"
- },
  "https://www.slidegaming.co.za/product/one-piece-tcg-extra-booster-box-eb-05/": {
-  "title": "One Piece TCG: Extra Booster Box (EB-05) \u2013 December Restock",
+  "title": "One Piece TCG: Extra Booster Box (EB-05)",
   "price": 5250.0,
   "available": true,
   "url": "https://www.slidegaming.co.za/product/one-piece-tcg-extra-booster-box-eb-05/"
+ },
+ "https://www.slidegaming.co.za/product/one-piece-tcg-extra-booster-pack-eb-05/": {
+  "title": "One Piece TCG: Extra Booster Pack (EB-05)",
+  "price": 225.0,
+  "available": true,
+  "url": "https://www.slidegaming.co.za/product/one-piece-tcg-extra-booster-pack-eb-05/"
  },
  "https://www.slidegaming.co.za/product/one-piece-card-game-heroines-special-set/": {
   "title": "One Piece Card Game \u2013 Heroines Special Set",
@@ -19,13 +19,13 @@
  },
  "https://www.slidegaming.co.za/product/one-piece-the-worlds-strongest-warriors-op-17-booster-box-oct-import/": {
   "title": "One Piece: The World\u2019s Strongest Warriors (OP-17) \u2013 Booster Box",
-  "price": 6575.0,
+  "price": 5575.0,
   "available": true,
   "url": "https://www.slidegaming.co.za/product/one-piece-the-worlds-strongest-warriors-op-17-booster-box-oct-import/"
  },
  "https://www.slidegaming.co.za/product/one-piece-card-game-booster-pack-op-17-the-worlds-strongest-warriors/": {
   "title": "One Piece Card Game: Booster Pack (OP-17) \u2013 The World\u2019s Strongest Warriors",
-  "price": 275.0,
+  "price": 235.0,
   "available": true,
   "url": "https://www.slidegaming.co.za/product/one-piece-card-game-booster-pack-op-17-the-worlds-strongest-warriors/"
  },
