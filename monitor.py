@@ -76,8 +76,12 @@ def min_price(text):
     return min(vals) if vals else None
 
 
+OTHER_GAME_RE = re.compile(r"digimon|dragon ?ball|pok[eé]mon|yu-?gi-?oh|magic: the gathering|lorcana|gundam|"
+                           r"union arena|riftbound|weiss|star wars|flesh and blood", re.I)
+
+
 def keep(site, text):
-    return not site.get("filter") or bool(OP_RE.search(text))
+    return not site.get("filter") or (bool(OP_RE.search(text)) and not OTHER_GAME_RE.search(text))
 
 
 def origin(url):
@@ -298,10 +302,16 @@ def parse_pbandai(html, base):
             if parent is None or len({urljoin(base, x["href"]).split("?")[0]
                                       for x in parent.find_all("a", href=PB_ITEM_RE)}) > 1:
                 break
+            if len(parent.get_text(" ", strip=True)) > 400:  # a page with one result: don't swallow the page
+                break
             card = parent
         txt = re.sub(r"\s+", " ", card.get_text(" ", strip=True).replace("\u200c", ""))
         price, status = PB_PRICE_RE.search(txt), PB_STATUS_RE.search(txt)
-        title = (txt[:price.start()] if price else a.get_text(" ", strip=True)).strip()
+        names = [re.sub(r"\s+", " ", x.get_text(" ", strip=True)) for x in card.find_all("a", href=PB_ITEM_RE)
+                 if urljoin(base, x["href"]).split("?")[0] == url]
+        names = [t for t in names if t and not PB_PRICE_RE.match(t)]
+        title = (max(names, key=len) if names else txt[:price.start()] if price else "").strip()
+        title = PB_PRICE_RE.split(title)[0].strip()  # a link wrapping the whole card: keep the name part
         if not title:
             continue
         status = status.group(0).upper() if status else ""

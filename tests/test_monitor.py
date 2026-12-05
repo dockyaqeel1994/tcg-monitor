@@ -168,6 +168,18 @@ def test_pbandai():
                     "ONE PIECE CARD GAME Japanese 4th Anniver": "PREORDER",   # any language on Premium Bandai
                     "S.H.Figuarts SON GOKU": "IN STOCK"}                      # (pbandai() drops non-One Piece)
     assert m.pbandai_alerts(items, items) == []                                # nothing changed
+    one = """<main><div>1 results FILTER (4) SORT BY Sort by Newest Release PER PAGE : 20 40</div><ul><li>
+    <a href="/us/item/N9"><img alt="x"><p>ONE PIECE CARD GAME -THE DOMINANCE OF GOD- [OP-18] Booster Box</p>
+    <p>US$120.00</p><span>PRE-ORDER</span></a></li></ul></main>"""
+    (n,) = m.parse_pbandai(one, "https://p-bandai.com/us/series/x").values()   # page with a single result
+    assert n["title"] == "ONE PIECE CARD GAME -THE DOMINANCE OF GOD- [OP-18] Booster Box"
+    assert n["price"] == 120.0 and n["preorder"]
+
+
+def test_other_games_filtered():
+    site = {"filter": True}
+    assert m.keep(site, "One Piece Card Game - [OP-18] - Booster Box -Preorder-")
+    assert not m.keep(site, "Digimon Trading Card Game - Starter Deck Yukinamon [ST-26] -Preorder-")
 
 
 def test_kai_draft():
