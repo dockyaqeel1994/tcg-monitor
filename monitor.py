@@ -307,7 +307,8 @@ def parse_pbandai(html, base):
             card = parent
         txt = re.sub(r"\s+", " ", card.get_text(" ", strip=True).replace("\u200c", ""))
         price, status = PB_PRICE_RE.search(txt), PB_STATUS_RE.search(txt)
-        names = [re.sub(r"\s+", " ", x.get_text(" ", strip=True)) for x in card.find_all("a", href=PB_ITEM_RE)
+        names = [re.sub(r"\s+", " ", x.get_text(" ", strip=True).replace("\u200c", ""))
+                 for x in card.find_all("a", href=PB_ITEM_RE)
                  if urljoin(base, x["href"]).split("?")[0] == url]
         names = [t for t in names if t and not PB_PRICE_RE.match(t)]
         title = (max(names, key=len) if names else txt[:price.start()] if price else "").strip()
@@ -317,7 +318,8 @@ def parse_pbandai(html, base):
         status = status.group(0).upper() if status else ""
         out[url] = {"title": title, "price": float(price.group(2).replace(",", "")) if price else None,
                     "cur": price.group(1) if price else "", "status": status,
-                    "available": status in ("PRE-ORDER", "IN STOCK"), "preorder": status == "PRE-ORDER", "url": url}
+                    "available": status in ("PRE-ORDER", "IN STOCK"), "preorder": status == "PRE-ORDER",
+                    "lottery": bool(re.search(r"chance to buy|drawing|lottery", txt, re.I)), "url": url}
     return out
 
 
@@ -591,6 +593,8 @@ def send_discord(by_site, failing, orders):
         for tag, n in alerts:
             if site.get("platform") == "pbandai":
                 what = "🆕 Pre-order open" if tag == "PREORDER" else "🟢 In stock"
+                if n.get("lottery"):
+                    what = "🎟️ Lottery open (enter for a chance to buy)"
                 price = f"{n['cur']}{n['price']:,.2f}" if n["price"] is not None else "price on page"
                 cards.append(f"### {site.get('flag', '')} {n['title']}\n**{what}** at **{site['name']}** · "
                              f"[{price}](<{n['url']}>)\n\u200b\n" + "─" * 20 + "\n")

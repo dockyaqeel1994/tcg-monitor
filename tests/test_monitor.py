@@ -170,10 +170,10 @@ def test_pbandai():
     assert m.pbandai_alerts(items, items) == []                                # nothing changed
     one = """<main><div>1 results FILTER (4) SORT BY Sort by Newest Release PER PAGE : 20 40</div><ul><li>
     <a href="/us/item/N9"><img alt="x"><p>ONE PIECE CARD GAME -THE DOMINANCE OF GOD- [OP-18] Booster Box</p>
-    <p>US$120.00</p><span>PRE-ORDER</span></a></li></ul></main>"""
+    <p>US$\u200c120.00</p><span>PRE-ORDER</span><span>CHANCE TO BUY DRAWING</span></a></li></ul></main>"""
     (n,) = m.parse_pbandai(one, "https://p-bandai.com/us/series/x").values()   # page with a single result
     assert n["title"] == "ONE PIECE CARD GAME -THE DOMINANCE OF GOD- [OP-18] Booster Box"
-    assert n["price"] == 120.0 and n["preorder"]
+    assert n["price"] == 120.0 and n["preorder"] and n["lottery"]
 
 
 def test_other_games_filtered():
