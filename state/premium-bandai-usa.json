@@ -1,11 +1,12 @@
 {
  "https://p-bandai.com/us/item/N9065182001": {
-  "title": "ONE PIECE CARD GAME -THE DOMINANCE OF GOD- [OP-18] Booster Box US$ \u200c120.00 PRE-ORDER CHANCE TO BUY DRAWING",
+  "title": "ONE PIECE CARD GAME -THE DOMINANCE OF GOD- [OP-18] Booster Box",
   "price": 120.0,
   "cur": "US$",
   "status": "PRE-ORDER",
   "available": true,
   "preorder": true,
+  "lottery": true,
   "url": "https://p-bandai.com/us/item/N9065182001"
  }
 }
