@@ -398,13 +398,13 @@
  "premium-booster-the-best-op05-118-reprint": {
   "title": "Kaido (Reprint) OP05-118",
   "price": 27.0,
-  "available": true,
+  "available": false,
   "url": "https://blistcollectibles.co.za/products/premium-booster-the-best-op05-118-reprint"
  },
  "extra-booster-anime-25th-collection-eb02-020": {
   "title": "We Are! EB02-020",
   "price": 27.0,
-  "available": true,
+  "available": false,
   "url": "https://blistcollectibles.co.za/products/extra-booster-anime-25th-collection-eb02-020"
  },
  "500-years-in-the-future-op07-111": {
@@ -452,7 +452,7 @@
  "starter-deck-23-red-shanks-op09-001-reprint": {
   "title": "Shanks (Reprint) OP09-001",
   "price": 20.0,
-  "available": true,
+  "available": false,
   "url": "https://blistcollectibles.co.za/products/starter-deck-23-red-shanks-op09-001-reprint"
  },
  "don-alternate-art-rocks-the-worlds-strongest-warriors": {
@@ -590,7 +590,7 @@
  "premium-booster-the-best-vol-2-op09-046-reprint": {
   "title": "Crocodile (Reprint) OP09-046 (Premium Booster Vol. 2)",
   "price": 12.0,
-  "available": true,
+  "available": false,
   "url": "https://blistcollectibles.co.za/products/premium-booster-the-best-vol-2-op09-046-reprint"
  },
  "premium-booster-the-best-op04-104-reprint": {
@@ -644,7 +644,7 @@
  "carrying-on-his-will-op13-064": {
   "title": "Gol.D.Roger (064) OP13-064",
   "price": 12.0,
-  "available": true,
+  "available": false,
   "url": "https://blistcollectibles.co.za/products/carrying-on-his-will-op13-064"
  },
  "premium-booster-the-best-vol-2-op09-065-reprint": {
@@ -668,7 +668,7 @@
  "carrying-on-his-will-op13-066": {
   "title": "Silvers Rayleigh OP13-066",
   "price": 12.0,
-  "available": true,
+  "available": false,
   "url": "https://blistcollectibles.co.za/products/carrying-on-his-will-op13-066"
  },
  "carrying-on-his-will-op13-023": {
@@ -1574,7 +1574,7 @@
  "the-azure-seas-seven-op14-090": {
   "title": "Mr.1(Daz.Bonez) OP14-090",
   "price": 6.0,
-  "available": true,
+  "available": false,
   "url": "https://blistcollectibles.co.za/products/the-azure-seas-seven-op14-090"
  },
  "extra-booster-memorial-collection-eb01-042": {
@@ -1868,7 +1868,7 @@
  "the-dominance-of-god-op18-085": {
   "title": "Cerberus OP18-085",
   "price": 5.0,
-  "available": true,
+  "available": false,
   "url": "https://blistcollectibles.co.za/products/the-dominance-of-god-op18-085"
  },
  "the-dominance-of-god-op18-097": {
@@ -2054,7 +2054,7 @@
  "a-fist-of-divine-speed-op11-041": {
   "title": "Nami (041) OP11-041",
   "price": 5.0,
-  "available": true,
+  "available": false,
   "url": "https://blistcollectibles.co.za/products/a-fist-of-divine-speed-op11-041"
  },
  "starter-deck-16-green-uta-p-029": {
@@ -5228,13 +5228,13 @@
  "two-legends-op08-057": {
   "title": "King (057) OP08-057",
   "price": 3.0,
-  "available": true,
+  "available": false,
   "url": "https://blistcollectibles.co.za/products/two-legends-op08-057"
  },
  "two-legends-op08-098": {
   "title": "Kalgara (098) OP08-098",
   "price": 3.0,
-  "available": true,
+  "available": false,
   "url": "https://blistcollectibles.co.za/products/two-legends-op08-098"
  },
  "legacy-of-the-master-op12-040": {
@@ -5264,7 +5264,7 @@
  "a-fist-of-divine-speed-op11-062": {
   "title": "Charlotte Katakuri (062) OP11-062",
   "price": 3.0,
-  "available": true,
+  "available": false,
   "url": "https://blistcollectibles.co.za/products/a-fist-of-divine-speed-op11-062"
  },
  "the-azure-seas-seven-op14-001": {
