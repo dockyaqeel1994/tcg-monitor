@@ -13,7 +13,7 @@
  },
  "https://www.untappedpotentialtcg.co.za/product/jewelry-bonney-eb05-001-super-rare-alternate-art-foil-op-eb05-eb05-001-f": {
   "title": "Jewelry Bonney - EB05-001 (Super Rare Alternate Art) (Foil)",
-  "price": 306.0,
+  "price": 310.0,
   "available": true,
   "url": "https://www.untappedpotentialtcg.co.za/product/jewelry-bonney-eb05-001-super-rare-alternate-art-foil-op-eb05-eb05-001-f"
  },
@@ -25,7 +25,7 @@
  },
  "https://www.untappedpotentialtcg.co.za/product/mr-2-bon-kurei-bentham-op14-091-foil-op-op14-op14-091-foil-nm-en-670639-": {
   "title": "Mr.2.Bon.Kurei (Bentham) - OP14-091 (Foil)",
-  "price": 197.0,
+  "price": 187.0,
   "available": true,
   "url": "https://www.untappedpotentialtcg.co.za/product/mr-2-bon-kurei-bentham-op14-091-foil-op-op14-op14-091-foil-nm-en-670639-"
  },
@@ -37,7 +37,7 @@
  },
  "https://www.untappedpotentialtcg.co.za/product/baby-5-eb05-004-alternate-art-foil-op-eb05-eb05-004-foil-nm-en-726585-ex": {
   "title": "Baby 5 - EB05-004 (Alternate Art) (Foil)",
-  "price": 164.0,
+  "price": 162.0,
   "available": true,
   "url": "https://www.untappedpotentialtcg.co.za/product/baby-5-eb05-004-alternate-art-foil-op-eb05-eb05-004-foil-nm-en-726585-ex"
  },
@@ -61,39 +61,33 @@
  },
  "https://www.untappedpotentialtcg.co.za/product/demon-aura-nine-sword-style-asura-blades-drawn-dead-man-s-game-op12-037-": {
   "title": "Demon Aura Nine Sword Style Asura Blades Drawn Dead Man's Game - OP12-037 (Foil)",
-  "price": 73.0,
+  "price": 75.0,
   "available": true,
   "url": "https://www.untappedpotentialtcg.co.za/product/demon-aura-nine-sword-style-asura-blades-drawn-dead-man-s-game-op12-037-"
  },
  "https://www.untappedpotentialtcg.co.za/product/silvers-rayleigh-op08-118-reprint-foil-premium-booster-the-best-vol-2-op": {
   "title": "Silvers Rayleigh - OP08-118 (Reprint) (Foil) - Premium Booster -The Best- Vol. 2",
-  "price": 49.0,
+  "price": 46.0,
   "available": true,
   "url": "https://www.untappedpotentialtcg.co.za/product/silvers-rayleigh-op08-118-reprint-foil-premium-booster-the-best-vol-2-op"
  },
  "https://www.untappedpotentialtcg.co.za/product/trafalgar-law-p-093-illustration-box-vol-6-foil-one-piece-promotion-card": {
   "title": "Trafalgar Law - P-093 (Illustration Box Vol.6) (Foil) - One Piece Promotion Cards",
-  "price": 35.0,
+  "price": 34.0,
   "available": true,
   "url": "https://www.untappedpotentialtcg.co.za/product/trafalgar-law-p-093-illustration-box-vol-6-foil-one-piece-promotion-card"
  },
  "https://www.untappedpotentialtcg.co.za/product/don-card-alternate-art-foil-op-eb05-foil-nm-en-725205-extra-booster-one-": {
   "title": "DON!! Card (Alternate Art) (Foil)",
-  "price": 22.0,
+  "price": 17.0,
   "available": true,
   "url": "https://www.untappedpotentialtcg.co.za/product/don-card-alternate-art-foil-op-eb05-foil-nm-en-725205-extra-booster-one-"
  },
  "https://www.untappedpotentialtcg.co.za/product/edward-newgate-st15-002-foil-op-st15-st15-002-foil-nm-en-580987-starter-": {
   "title": "Edward.Newgate - ST15-002 (Foil)",
-  "price": 15.0,
+  "price": 14.0,
   "available": true,
   "url": "https://www.untappedpotentialtcg.co.za/product/edward-newgate-st15-002-foil-op-st15-st15-002-foil-nm-en-580987-starter-"
- },
- "https://www.untappedpotentialtcg.co.za/product/ripley-eb05-047-foil-op-eb05-eb05-047-foil-nm-en-716124-extra-booster-on": {
-  "title": "Ripley - EB05-047 (Foil)",
-  "price": 11.0,
-  "available": true,
-  "url": "https://www.untappedpotentialtcg.co.za/product/ripley-eb05-047-foil-op-eb05-eb05-047-foil-nm-en-716124-extra-booster-on"
  },
  "https://www.untappedpotentialtcg.co.za/product/shirahoshi-st08-006-non-foil-op-st08-006-nonfoil-nm-en-503234-starter-de": {
   "title": "Shirahoshi - ST08-006 (Non-Foil)",
@@ -107,29 +101,23 @@
   "available": true,
   "url": "https://www.untappedpotentialtcg.co.za/product/boa-hancock-eb05-028-foil-op-eb05-eb05-028-foil-nm-en-717813-extra-boost"
  },
+ "https://www.untappedpotentialtcg.co.za/product/ripley-eb05-047-foil-op-eb05-eb05-047-foil-nm-en-716124-extra-booster-on": {
+  "title": "Ripley - EB05-047 (Foil)",
+  "price": 10.0,
+  "available": true,
+  "url": "https://www.untappedpotentialtcg.co.za/product/ripley-eb05-047-foil-op-eb05-eb05-047-foil-nm-en-716124-extra-booster-on"
+ },
+ "https://www.untappedpotentialtcg.co.za/product/buckin-op08-051-non-foil-op-op08-051-nonfoil-nm-en-558079-two-legends-en": {
+  "title": "Buckin - OP08-051 (Non-Foil)",
+  "price": 9.0,
+  "available": true,
+  "url": "https://www.untappedpotentialtcg.co.za/product/buckin-op08-051-non-foil-op-op08-051-nonfoil-nm-en-558079-two-legends-en"
+ },
  "https://www.untappedpotentialtcg.co.za/product/nefeltari-vivi-st08-007-non-foil-op-st08-007-nonfoil-nm-en-503232-starte": {
   "title": "Nefeltari Vivi - ST08-007 (Non-Foil)",
   "price": 8.0,
   "available": true,
   "url": "https://www.untappedpotentialtcg.co.za/product/nefeltari-vivi-st08-007-non-foil-op-st08-007-nonfoil-nm-en-503232-starte"
- },
- "https://www.untappedpotentialtcg.co.za/product/buckin-op08-051-non-foil-op-op08-051-nonfoil-nm-en-558079-two-legends-en": {
-  "title": "Buckin - OP08-051 (Non-Foil)",
-  "price": 6.0,
-  "available": true,
-  "url": "https://www.untappedpotentialtcg.co.za/product/buckin-op08-051-non-foil-op-op08-051-nonfoil-nm-en-558079-two-legends-en"
- },
- "https://www.untappedpotentialtcg.co.za/product/rebecca-eb05-018-foil-op-eb05-eb05-018-foil-nm-en-721365-extra-booster-o": {
-  "title": "Rebecca - EB05-018 (Foil)",
-  "price": 6.0,
-  "available": true,
-  "url": "https://www.untappedpotentialtcg.co.za/product/rebecca-eb05-018-foil-op-eb05-eb05-018-foil-nm-en-721365-extra-booster-o"
- },
- "https://www.untappedpotentialtcg.co.za/product/you-need-me-don-t-you-eb05-040-foil-op-eb05-eb05-040-foil-nm-en-722648-e": {
-  "title": "You Need Me, Don't You?!! - EB05-040 (Foil)",
-  "price": 6.0,
-  "available": true,
-  "url": "https://www.untappedpotentialtcg.co.za/product/you-need-me-don-t-you-eb05-040-foil-op-eb05-eb05-040-foil-nm-en-722648-e"
  },
  "https://www.untappedpotentialtcg.co.za/product/baby-5-eb05-004-foil-op-eb05-eb05-004-foil-nm-en-721358-extra-booster-on": {
   "title": "Baby 5 - EB05-004 (Foil)",
@@ -155,41 +143,29 @@
   "available": true,
   "url": "https://www.untappedpotentialtcg.co.za/product/monkey-d-garp-st08-010-non-foil-op-st08-010-nonfoil-nm-en-503241-starter"
  },
- "https://www.untappedpotentialtcg.co.za/product/perona-eb05-043-foil-op-eb05-eb05-043-foil-nm-en-721355-extra-booster-on": {
-  "title": "Perona - EB05-043 (Foil)",
-  "price": 5.0,
-  "available": true,
-  "url": "https://www.untappedpotentialtcg.co.za/product/perona-eb05-043-foil-op-eb05-eb05-043-foil-nm-en-721355-extra-booster-on"
- },
  "https://www.untappedpotentialtcg.co.za/product/queen-op17-065-non-foil-op-op17-op17-065-nonfoil-nm-en-708066-the-world-": {
   "title": "Queen - OP17-065 (Non-Foil)",
   "price": 5.0,
   "available": true,
   "url": "https://www.untappedpotentialtcg.co.za/product/queen-op17-065-non-foil-op-op17-op17-065-nonfoil-nm-en-708066-the-world-"
  },
- "https://www.untappedpotentialtcg.co.za/product/tony-tony-chopper-op17-084-non-foil-op-op17-op17-084-nonfoil-nm-en-70839": {
-  "title": "Tony Tony.Chopper - OP17-084 (Non-Foil)",
+ "https://www.untappedpotentialtcg.co.za/product/rebecca-eb05-018-foil-op-eb05-eb05-018-foil-nm-en-721365-extra-booster-o": {
+  "title": "Rebecca - EB05-018 (Foil)",
   "price": 5.0,
   "available": true,
-  "url": "https://www.untappedpotentialtcg.co.za/product/tony-tony-chopper-op17-084-non-foil-op-op17-op17-084-nonfoil-nm-en-70839"
+  "url": "https://www.untappedpotentialtcg.co.za/product/rebecca-eb05-018-foil-op-eb05-eb05-018-foil-nm-en-721365-extra-booster-o"
  },
- "https://www.untappedpotentialtcg.co.za/product/vinsmoke-reiju-eb05-031-foil-op-eb05-eb05-031-foil-nm-en-721353-extra-bo": {
-  "title": "Vinsmoke Reiju - EB05-031 (Foil)",
+ "https://www.untappedpotentialtcg.co.za/product/you-need-me-don-t-you-eb05-040-foil-op-eb05-eb05-040-foil-nm-en-722648-e": {
+  "title": "You Need Me, Don't You?!! - EB05-040 (Foil)",
   "price": 5.0,
   "available": true,
-  "url": "https://www.untappedpotentialtcg.co.za/product/vinsmoke-reiju-eb05-031-foil-op-eb05-eb05-031-foil-nm-en-721353-extra-bo"
+  "url": "https://www.untappedpotentialtcg.co.za/product/you-need-me-don-t-you-eb05-040-foil-op-eb05-eb05-040-foil-nm-en-722648-e"
  },
  "https://www.untappedpotentialtcg.co.za/product/atmos-op08-040-non-foil-op-op08-040-nonfoil-nm-en-558067-two-legends-eng": {
   "title": "Atmos - OP08-040 (Non-Foil)",
   "price": 4.0,
   "available": true,
   "url": "https://www.untappedpotentialtcg.co.za/product/atmos-op08-040-non-foil-op-op08-040-nonfoil-nm-en-558067-two-legends-eng"
- },
- "https://www.untappedpotentialtcg.co.za/product/camie-eb05-012-foil-op-eb05-eb05-012-foil-nm-en-716976-extra-booster-one": {
-  "title": "Camie - EB05-012 (Foil)",
-  "price": 4.0,
-  "available": true,
-  "url": "https://www.untappedpotentialtcg.co.za/product/camie-eb05-012-foil-op-eb05-eb05-012-foil-nm-en-716976-extra-booster-one"
  },
  "https://www.untappedpotentialtcg.co.za/product/hibari-eb05-027-foil-op-eb05-eb05-027-foil-nm-en-716975-extra-booster-on": {
   "title": "Hibari - EB05-027  (Foil)",
@@ -209,12 +185,6 @@
   "available": true,
   "url": "https://www.untappedpotentialtcg.co.za/product/laboon-st08-012-non-foil-op-st08-012-nonfoil-nm-en-503239-starter-deck-8"
  },
- "https://www.untappedpotentialtcg.co.za/product/little-sadi-eb05-024-foil-op-eb05-eb05-024-foil-nm-en-721369-extra-boost": {
-  "title": "Little Sadi - EB05-024 (Foil)",
-  "price": 4.0,
-  "available": true,
-  "url": "https://www.untappedpotentialtcg.co.za/product/little-sadi-eb05-024-foil-op-eb05-eb05-024-foil-nm-en-721369-extra-boost"
- },
  "https://www.untappedpotentialtcg.co.za/product/monkey-d-luffy-st08-011-non-foil-op-st08-011-nonfoil-nm-en-503236-starte": {
   "title": "Monkey.D.Luffy - ST08-011 (Non-Foil)",
   "price": 4.0,
@@ -227,6 +197,12 @@
   "available": true,
   "url": "https://www.untappedpotentialtcg.co.za/product/mr-2-bon-kurei-bentham-st08-013-non-foil-op-st08-013-nonfoil-nm-en-50323"
  },
+ "https://www.untappedpotentialtcg.co.za/product/perona-eb05-043-foil-op-eb05-eb05-043-foil-nm-en-721355-extra-booster-on": {
+  "title": "Perona - EB05-043 (Foil)",
+  "price": 4.0,
+  "available": true,
+  "url": "https://www.untappedpotentialtcg.co.za/product/perona-eb05-043-foil-op-eb05-eb05-043-foil-nm-en-721355-extra-booster-on"
+ },
  "https://www.untappedpotentialtcg.co.za/product/silvers-rayleigh-op12-001-non-foil-op-op12-001-nonfoil-nm-en-643723-lega": {
   "title": "Silvers Rayleigh - OP12-001 (Non-Foil)",
   "price": 4.0,
@@ -238,6 +214,18 @@
   "price": 4.0,
   "available": true,
   "url": "https://www.untappedpotentialtcg.co.za/product/take-care-everybody-eb05-030-foil-op-eb05-eb05-030-foil-nm-en-722646-ext"
+ },
+ "https://www.untappedpotentialtcg.co.za/product/tony-tony-chopper-op17-084-non-foil-op-op17-op17-084-nonfoil-nm-en-70839": {
+  "title": "Tony Tony.Chopper - OP17-084 (Non-Foil)",
+  "price": 4.0,
+  "available": true,
+  "url": "https://www.untappedpotentialtcg.co.za/product/tony-tony-chopper-op17-084-non-foil-op-op17-op17-084-nonfoil-nm-en-70839"
+ },
+ "https://www.untappedpotentialtcg.co.za/product/vinsmoke-reiju-eb05-031-foil-op-eb05-eb05-031-foil-nm-en-721353-extra-bo": {
+  "title": "Vinsmoke Reiju - EB05-031 (Foil)",
+  "price": 4.0,
+  "available": true,
+  "url": "https://www.untappedpotentialtcg.co.za/product/vinsmoke-reiju-eb05-031-foil-op-eb05-eb05-031-foil-nm-en-721353-extra-bo"
  },
  "https://www.untappedpotentialtcg.co.za/product/ahiru-eb05-051-non-foil-op-eb05-eb05-051-nonfoil-nm-en-715821-extra-boos": {
   "title": "Ahiru - EB05-051 (Non-Foil)",
@@ -298,6 +286,12 @@
   "price": 3.5,
   "available": true,
   "url": "https://www.untappedpotentialtcg.co.za/product/brook-op17-091-non-foil-op-op17-op17-091-nonfoil-nm-en-712645-the-world-"
+ },
+ "https://www.untappedpotentialtcg.co.za/product/camie-eb05-012-foil-op-eb05-eb05-012-foil-nm-en-716976-extra-booster-one": {
+  "title": "Camie - EB05-012 (Foil)",
+  "price": 3.5,
+  "available": true,
+  "url": "https://www.untappedpotentialtcg.co.za/product/camie-eb05-012-foil-op-eb05-eb05-012-foil-nm-en-716976-extra-booster-one"
  },
  "https://www.untappedpotentialtcg.co.za/product/charlotte-brulee-eb05-054-non-foil-op-eb05-eb05-054-nonfoil-nm-en-714392": {
   "title": "Charlotte Brulee - EB05-054 (Non-Foil)",
@@ -496,6 +490,12 @@
   "price": 3.5,
   "available": true,
   "url": "https://www.untappedpotentialtcg.co.za/product/kurozumi-orochi-op17-066-non-foil-op-op17-op17-066-nonfoil-nm-en-712628-"
+ },
+ "https://www.untappedpotentialtcg.co.za/product/little-sadi-eb05-024-foil-op-eb05-eb05-024-foil-nm-en-721369-extra-boost": {
+  "title": "Little Sadi - EB05-024 (Foil)",
+  "price": 3.5,
+  "available": true,
+  "url": "https://www.untappedpotentialtcg.co.za/product/little-sadi-eb05-024-foil-op-eb05-eb05-024-foil-nm-en-721369-extra-boost"
  },
  "https://www.untappedpotentialtcg.co.za/product/luffy-now-s-your-chance-eb05-008-non-foil-op-eb05-eb05-008-nonfoil-nm-en": {
   "title": "Luffy, Now's Your Chance - EB05-008 (Non-Foil)",
