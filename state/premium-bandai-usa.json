@@ -1,4 +1,14 @@
 {
+ "https://p-bandai.com/us/item/N9065182002": {
+  "title": "ONE PIECE CARD GAME -THE DOMINANCE OF GOD- [OP-18] Booster Box",
+  "price": 120.0,
+  "cur": "US$",
+  "status": "OUT OF STOCK",
+  "available": false,
+  "preorder": false,
+  "lottery": false,
+  "url": "https://p-bandai.com/us/item/N9065182002"
+ },
  "https://p-bandai.com/us/item/N9065182001": {
   "title": "ONE PIECE CARD GAME -THE DOMINANCE OF GOD- [OP-18] Booster Box",
   "price": 120.0,
@@ -188,15 +198,5 @@
   "preorder": false,
   "lottery": false,
   "url": "https://p-bandai.com/us/item/N9061361004"
- },
- "https://p-bandai.com/us/item/N2835216004": {
-  "title": "ONE PIECE CARD GAME ONE PIECE Heroines Special Set [October 2026 Delivery]",
-  "price": 70.0,
-  "cur": "US$",
-  "status": "PRE-ORDER CLOSED",
-  "available": false,
-  "preorder": false,
-  "lottery": false,
-  "url": "https://p-bandai.com/us/item/N2835216004"
  }
 }
