@@ -25,7 +25,7 @@
  },
  "https://www.untappedpotentialtcg.co.za/product/mr-2-bon-kurei-bentham-op14-091-foil-op-op14-op14-091-foil-nm-en-670639-": {
   "title": "Mr.2.Bon.Kurei (Bentham) - OP14-091 (Foil)",
-  "price": 192.0,
+  "price": 205.0,
   "available": true,
   "url": "https://www.untappedpotentialtcg.co.za/product/mr-2-bon-kurei-bentham-op14-091-foil-op-op14-op14-091-foil-nm-en-670639-"
  },
@@ -89,29 +89,23 @@
   "available": true,
   "url": "https://www.untappedpotentialtcg.co.za/product/ripley-eb05-047-foil-op-eb05-eb05-047-foil-nm-en-716124-extra-booster-on"
  },
- "https://www.untappedpotentialtcg.co.za/product/buckin-op08-051-non-foil-op-op08-051-nonfoil-nm-en-558079-two-legends-en": {
-  "title": "Buckin - OP08-051 (Non-Foil)",
-  "price": 8.0,
-  "available": true,
-  "url": "https://www.untappedpotentialtcg.co.za/product/buckin-op08-051-non-foil-op-op08-051-nonfoil-nm-en-558079-two-legends-en"
- },
  "https://www.untappedpotentialtcg.co.za/product/nefeltari-vivi-st08-007-non-foil-op-st08-007-nonfoil-nm-en-503232-starte": {
   "title": "Nefeltari Vivi - ST08-007 (Non-Foil)",
   "price": 8.0,
   "available": true,
   "url": "https://www.untappedpotentialtcg.co.za/product/nefeltari-vivi-st08-007-non-foil-op-st08-007-nonfoil-nm-en-503232-starte"
  },
- "https://www.untappedpotentialtcg.co.za/product/baby-5-eb05-004-foil-op-eb05-eb05-004-foil-nm-en-721358-extra-booster-on": {
-  "title": "Baby 5 - EB05-004 (Foil)",
-  "price": 5.0,
+ "https://www.untappedpotentialtcg.co.za/product/buckin-op08-051-non-foil-op-op08-051-nonfoil-nm-en-558079-two-legends-en": {
+  "title": "Buckin - OP08-051 (Non-Foil)",
+  "price": 7.0,
   "available": true,
-  "url": "https://www.untappedpotentialtcg.co.za/product/baby-5-eb05-004-foil-op-eb05-eb05-004-foil-nm-en-721358-extra-booster-on"
+  "url": "https://www.untappedpotentialtcg.co.za/product/buckin-op08-051-non-foil-op-op08-051-nonfoil-nm-en-558079-two-legends-en"
  },
- "https://www.untappedpotentialtcg.co.za/product/fight-and-die-with-me-eb05-009-foil-op-eb05-eb05-009-foil-nm-en-718687-e": {
-  "title": "Fight and Die with Me!!! - EB05-009 (Foil)",
+ "https://www.untappedpotentialtcg.co.za/product/black-maria-eb05-037-foil-op-eb05-eb05-037-foil-nm-en-718642-extra-boost": {
+  "title": "Black Maria - EB05-037 (Foil)",
   "price": 5.0,
   "available": true,
-  "url": "https://www.untappedpotentialtcg.co.za/product/fight-and-die-with-me-eb05-009-foil-op-eb05-eb05-009-foil-nm-en-718687-e"
+  "url": "https://www.untappedpotentialtcg.co.za/product/black-maria-eb05-037-foil-op-eb05-eb05-037-foil-nm-en-718642-extra-boost"
  },
  "https://www.untappedpotentialtcg.co.za/product/monkey-d-garp-st08-010-non-foil-op-st08-010-nonfoil-nm-en-503241-starter": {
   "title": "Monkey.D.Garp - ST08-010 (Non-Foil)",
@@ -125,11 +119,17 @@
   "available": true,
   "url": "https://www.untappedpotentialtcg.co.za/product/atmos-op08-040-non-foil-op-op08-040-nonfoil-nm-en-558067-two-legends-eng"
  },
- "https://www.untappedpotentialtcg.co.za/product/black-maria-eb05-037-foil-op-eb05-eb05-037-foil-nm-en-718642-extra-boost": {
-  "title": "Black Maria - EB05-037 (Foil)",
+ "https://www.untappedpotentialtcg.co.za/product/baby-5-eb05-004-foil-op-eb05-eb05-004-foil-nm-en-721358-extra-booster-on": {
+  "title": "Baby 5 - EB05-004 (Foil)",
   "price": 4.0,
   "available": true,
-  "url": "https://www.untappedpotentialtcg.co.za/product/black-maria-eb05-037-foil-op-eb05-eb05-037-foil-nm-en-718642-extra-boost"
+  "url": "https://www.untappedpotentialtcg.co.za/product/baby-5-eb05-004-foil-op-eb05-eb05-004-foil-nm-en-721358-extra-booster-on"
+ },
+ "https://www.untappedpotentialtcg.co.za/product/fight-and-die-with-me-eb05-009-foil-op-eb05-eb05-009-foil-nm-en-718687-e": {
+  "title": "Fight and Die with Me!!! - EB05-009 (Foil)",
+  "price": 4.0,
+  "available": true,
+  "url": "https://www.untappedpotentialtcg.co.za/product/fight-and-die-with-me-eb05-009-foil-op-eb05-eb05-009-foil-nm-en-718687-e"
  },
  "https://www.untappedpotentialtcg.co.za/product/koby-st08-004-non-foil-op-st08-004-nonfoil-nm-en-503229-starter-deck-8-m": {
   "title": "Koby - ST08-004 (Non-Foil)",
