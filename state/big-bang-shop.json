@@ -1,4 +1,16 @@
 {
+ "whackoos-one-piece-silly-faces-series-plush-blind-box": {
+  "title": "Whackoos: One Piece Silly Faces Series Plush Blind Box",
+  "price": 359.0,
+  "available": true,
+  "url": "https://bigbangshop.co.za/products/whackoos-one-piece-silly-faces-series-plush-blind-box"
+ },
+ "whackoos-one-piece-plush-series-blind-box": {
+  "title": "Whackoos: One Piece Plush Series Blind Box",
+  "price": 399.0,
+  "available": true,
+  "url": "https://bigbangshop.co.za/products/whackoos-one-piece-plush-series-blind-box"
+ },
  "dznr-collector-plush-one-piece-usopp-dead-or-alive-edition": {
   "title": "DZNR Collector Plush: One Piece - Usopp (Dead or Alive Edition)",
   "price": 299.0,
@@ -80,7 +92,7 @@
  "one-piece-fantasy-dream-journey-pendant-plush-blind-box": {
   "title": "One Piece: Fantasy Dream Journey Pendant Plush Blind Box",
   "price": 429.0,
-  "available": false,
+  "available": true,
   "url": "https://bigbangshop.co.za/products/one-piece-fantasy-dream-journey-pendant-plush-blind-box"
  },
  "one-piece-straw-hat-showdown-mini-figures-5-pack": {
@@ -164,13 +176,13 @@
  "one-piece-starter-deck-eustasscaptainkid-st-36": {
   "title": "One Piece Starter Deck: Eustass\"Captain\"Kid (ST-36)",
   "price": 399.0,
-  "available": false,
+  "available": true,
   "url": "https://bigbangshop.co.za/products/one-piece-starter-deck-eustasscaptainkid-st-36"
  },
  "one-piece-starter-deck-sabo-st-35": {
   "title": "One Piece Starter Deck: Sabo (ST-35)",
   "price": 399.0,
-  "available": false,
+  "available": true,
   "url": "https://bigbangshop.co.za/products/one-piece-starter-deck-sabo-st-35"
  },
  "one-piece-starter-deck-charlotte-katakuri-st-34": {
@@ -182,13 +194,13 @@
  "one-piece-starter-deck-kuzan-st-33": {
   "title": "One Piece Starter Deck: Kuzan (ST-33)",
   "price": 399.0,
-  "available": false,
+  "available": true,
   "url": "https://bigbangshop.co.za/products/one-piece-starter-deck-kuzan-st-33"
  },
  "one-piece-starter-deck-roronoa-zoro-st-32": {
   "title": "One Piece Starter Deck: Roronoa Zoro (ST-32)",
   "price": 499.0,
-  "available": false,
+  "available": true,
   "url": "https://bigbangshop.co.za/products/one-piece-starter-deck-roronoa-zoro-st-32"
  },
  "one-piece-starter-deck-monkey-d-luffy-st-31": {
