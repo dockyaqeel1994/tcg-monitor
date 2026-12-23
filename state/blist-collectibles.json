@@ -20,7 +20,7 @@
  "paramount-war-op02-026-alternate-art": {
   "title": "Sanji (Alternate Art) OP02-026",
   "price": 2291.0,
-  "available": true,
+  "available": false,
   "url": "https://blistcollectibles.co.za/products/paramount-war-op02-026-alternate-art"
  },
  "the-azure-seas-seven-eb01-003": {
@@ -34,6 +34,12 @@
   "price": 974.0,
   "available": true,
   "url": "https://blistcollectibles.co.za/products/premium-booster-the-best-p-053-full-art"
+ },
+ "st29-001-promo-monkey-d-luffy-japanese": {
+  "title": "Monkey.D.Luffy \nST29-001-Promo(Japanese)(pre-order)",
+  "price": 749.0,
+  "available": true,
+  "url": "https://blistcollectibles.co.za/products/st29-001-promo-monkey-d-luffy-japanese"
  },
  "legacy-of-the-master-op12-061-alternate-art": {
   "title": "Donquixote Rosinante (061) (Alternate Art) OP12-061",
@@ -122,7 +128,7 @@
  "legacy-of-the-master-op12-063-alternate-art": {
   "title": "Vinsmoke Reiju (Alternate Art) OP12-063",
   "price": 333.0,
-  "available": true,
+  "available": false,
   "url": "https://blistcollectibles.co.za/products/legacy-of-the-master-op12-063-alternate-art"
  },
  "the-dominance-of-god-op18-088-alternate-art": {
@@ -794,7 +800,7 @@
  "two-legends-op08-051": {
   "title": "Buckin OP08-051",
   "price": 11.0,
-  "available": true,
+  "available": false,
   "url": "https://blistcollectibles.co.za/products/two-legends-op08-051"
  },
  "a-fist-of-divine-speed-op11-097": {
