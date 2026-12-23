@@ -92,7 +92,7 @@
  "one-piece-monkey-d-luffy-15-cm-action-figure": {
   "title": "One Piece:  Monkey D. Luffy 15 cm Action Figure",
   "price": 399.0,
-  "available": false,
+  "available": true,
   "url": "https://bigbangshop.co.za/products/one-piece-monkey-d-luffy-15-cm-action-figure"
  },
  "one-piece-going-merry-ship": {
@@ -338,7 +338,7 @@
  "figuarts-zero-one-piece-extra-battle-nami-lightning-blast": {
   "title": "Figuarts Zero - One Piece: [EXTRA BATTLE] NAMI -LIGHTNING BLAST-",
   "price": 999.0,
-  "available": false,
+  "available": true,
   "url": "https://bigbangshop.co.za/products/figuarts-zero-one-piece-extra-battle-nami-lightning-blast"
  }
 }
