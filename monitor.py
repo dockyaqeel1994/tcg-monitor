@@ -40,6 +40,7 @@ SINGLES_MIN = float(env("SINGLES_MIN", "500"))
 DROP_PCT = float(env("DROP_PCT", "10")) / 100
 UA = ("Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) "
       "Chrome/124.0 Safari/537.36")
+KAI_FX = 20  # ZAR per EUR, as "fx" for the Kai sites in sites.py
 KAI_EMAIL, KAI_WHATSAPP = "info@kaiofcards.com", "31612147379"
 
 OP_RE = re.compile(r"one\s*piece|\b(?:OP|EB|PRB|ST)[- ]?\d{2}\b|\bP-\d{3}\b", re.I)
@@ -510,6 +511,12 @@ def sealed_only(alerts):
     return sorted(out, key=lambda a: not a[0].startswith("BOOSTER BOX"))  # boxes first
 
 
+def available_only(alerts):
+    """'all' stores: every product that can be bought now, whatever it is; booster boxes labelled first."""
+    out = [("BOOSTER BOX " + t if BOX_RE.search(n["title"]) else t, n) for t, n in alerts if n["available"]]
+    return sorted(out, key=lambda a: not a[0].startswith("BOOSTER BOX"))
+
+
 def kai_orders(items, done):
     """Available One Piece booster boxes whose set has not had an order alert yet -> {set: [items]}."""
     out = {}
@@ -619,7 +626,7 @@ def card(icon, title, rows, status=None):
     in_stock = sum(r[2] for r in rows)
     lines = []
     for name, p, ok, url, me in rows:
-        price = f"≈{zar(p)}" if name.startswith("Kai") else zar(p)
+        price = f"€{p / KAI_FX:,.2f} ≈{zar(p)}" if name.startswith("Kai") else zar(p)
         line = (f"{'🟢' if ok else '🔴'} {name}: [{price}](<{url}>)"
                 + (" + shipping" if name.startswith("Kai") else "") + ("" if ok else " · sold out")
                 + (("" if len(rows) == 1 else " ✅ only shop in stock" if in_stock == 1 else " ✅ cheapest")
@@ -765,8 +772,8 @@ def main():
             if path.exists():
                 old = json.loads(path.read_text())
                 alerts = (pbandai_alerts(old, new) if site.get("platform") == "pbandai"
-                          else diff(old, new, SINGLES_MIN / site.get("fx", 1)))
-            elif site.get("sealed"):  # first run: report what is in stock right now
+                          else diff(old, new, 0 if site.get("all") else SINGLES_MIN / site.get("fx", 1)))
+            elif site.get("sealed") or site.get("all"):  # first run: report what is in stock right now
                 alerts = [("IN STOCK", n) for n in new.values()]
             else:
                 alerts = None
@@ -774,6 +781,8 @@ def main():
             if alerts is not None:
                 if site.get("sealed"):
                     alerts = sealed_only(alerts)
+                elif site.get("all"):
+                    alerts = available_only(alerts)
                 print(f"[{site['name']}] {len(new)} products, {len(alerts)} alert(s)")
                 if alerts and not site.get("orders_only"):
                     by_site[site["name"]] = (site, alerts)
@@ -788,7 +797,7 @@ def main():
         cat = catalog()
         for site, alerts in by_site.values():
             for i, (t, n) in enumerate(alerts):
-                if site.get("sealed"):
+                if site.get("sealed") or site.get("all"):
                     rows = price_rows(n, site, cat)
                     others = [f"{s} R{p:,.0f}" + ("" if ok else " (sold out)") for s, p, ok, _, me in rows if not me]
                     alerts[i] = (t, {**n, "rows": rows, "cmp": "other shops: " + "; ".join(others) if others else ""})

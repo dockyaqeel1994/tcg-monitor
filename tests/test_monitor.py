@@ -204,6 +204,16 @@ def test_empty_shopify_feed_is_not_a_failure():
         m.ADAPTERS["shopify"] = real
 
 
+def test_available_only():
+    alerts = [("NEW", item("One Piece Card Game - Starter Deck [ST-29]", 12)),
+              ("NEW (sold out)", item("One Piece Card Game - [OP-18] - Booster Box", 140, False)),
+              ("BACK IN STOCK", item("One Piece Card Game - Illustration Box Vol. 8", 40)),
+              ("NEW", item("One Piece Card Game - [EB-04] - Booster Box", 120))]
+    assert [t for t, _ in m.available_only(alerts)] == ["BOOSTER BOX NEW", "NEW", "BACK IN STOCK"]
+    # diff with threshold 0 keeps cheap non-sealed items too (e.g. a playmat), as 'all' stores do
+    assert m.diff({}, {"p": item("One Piece Official Playmat", 15)}, 0)
+
+
 def test_kai_draft():
     os.environ.update(ORDER_NAME="A Name", ORDER_ADDRESS="1 Street, Johannesburg", ORDER_PHONE="+27 00")
     n = {"title": "One Piece Card Game - [EB-05] - Booster Box", "price": 199.95, "available": True, "url": "u"}

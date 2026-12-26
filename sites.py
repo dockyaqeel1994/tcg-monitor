@@ -20,6 +20,7 @@ fx: ZAR per unit of the store's currency (for the singles threshold and price co
 fast: True -> checked every 30 min with the Kai preorder page (Shopify stores only: quick)
 sealed: True -> only alert for sealed product that can be bought (no singles/accessories), booster
               boxes and preorders labelled; first run reports what's in stock. Default for every store.
+all: True -> report every product that can be bought (new, back in stock, price drop), no filters
 orders_only: True -> post only the order alerts, not every new/restocked/cheaper item
 order: "kai" -> checked by the fast Kai workflow; when a One Piece booster box is available, the
               alert includes a ready-to-send order email/WhatsApp to Kai (once per set)
@@ -51,6 +52,8 @@ SITES = [
     #  "url": "https://marvelloushobbies.com/universe/sports-cards/one-piece/"},
     {"name": "Card Cache (OP17)", "platform": "shopify",
      "url": "https://cardcache.co.za/collections/op-17"},
+    {"name": "Kai of Cards - sealed", "platform": "shopify", "cur": "EUR ", "fx": 20, "fast": True,
+     "all": True, "sealed": False, "url": "https://kaiofcards.com/collections/one-piece-sealed"},
     {"name": "Kai of Cards - preorder", "platform": "shopify", "cur": "EUR ", "fx": 20, "order": "kai",
      "orders_only": True, "filter": True,
      "url": "https://kaiofcards.com/collections/preorder"},
