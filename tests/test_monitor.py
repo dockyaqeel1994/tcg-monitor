@@ -182,6 +182,28 @@ def test_other_games_filtered():
     assert not m.keep(site, "Digimon Trading Card Game - Starter Deck Yukinamon [ST-26] -Preorder-")
 
 
+def test_empty_shopify_feed_is_not_a_failure():
+    real = m.ADAPTERS["shopify"]
+    try:
+        def fake(site, f):
+            site["_feed_total"] = 2  # feed loaded, but both products were filtered out (other games)
+            return {}
+        m.ADAPTERS["shopify"] = fake
+        assert m.snapshot({"name": "Kai", "platform": "shopify"}, None) == {}
+
+        def broken(site, f):
+            site["_feed_total"] = None  # feed never loaded (404 / removed page)
+            return {}
+        m.ADAPTERS["shopify"] = broken
+        try:
+            m.snapshot({"name": "Kai", "platform": "shopify"}, None)
+            assert False, "a feed that never loads must count as a failure"
+        except RuntimeError:
+            pass
+    finally:
+        m.ADAPTERS["shopify"] = real
+
+
 def test_kai_draft():
     os.environ.update(ORDER_NAME="A Name", ORDER_ADDRESS="1 Street, Johannesburg", ORDER_PHONE="+27 00")
     n = {"title": "One Piece Card Game - [EB-05] - Booster Box", "price": 199.95, "available": True, "url": "u"}

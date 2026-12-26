@@ -245,11 +245,13 @@ def shopify_feed(url):
 def shopify(site, f):
     feed = site.get("feed") or shopify_feed(site["url"])
     base, out = origin(site["url"]), {}
+    site["_feed_total"] = None  # None: the feed never loaded; a number: products in it before filtering
     for page in range(1, 41):
         r = get(feed, params={"limit": 250, "page": page})
         if r is None:
             break
         prods = r.json().get("products", [])
+        site["_feed_total"] = (site["_feed_total"] or 0) + len(prods)
         for p in prods:
             hay = " ".join([p["title"], p.get("vendor") or "", p.get("product_type") or "",
                             " ".join(p.get("tags") or [])])
@@ -348,6 +350,10 @@ ADAPTERS = {
 
 def snapshot(site, f):
     items = ADAPTERS[site["platform"]](site, f)
+    if not items and site.get("_feed_total") is not None:
+        # a Shopify feed that loaded but has no One Piece items (e.g. a preorder page between sets) is fine
+        print(f"[{site['name']}] feed loaded ({site['_feed_total']} products), none One Piece right now")
+        return items
     if not items:
         raise RuntimeError("no products found (page layout changed or blocked?)")
     return items
