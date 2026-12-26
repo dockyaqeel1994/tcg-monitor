@@ -422,7 +422,7 @@ def catalog():
     out = []
     for site in SITES:
         path = STATE_DIR / f"{slug(site['name'])}.json"
-        if not path.exists():
+        if not path.exists() or site["platform"] == "pbandai":  # Premium Bandai: foreign currencies, not local
             continue
         for n in json.loads(path.read_text()).values():
             if n["price"] and is_sealed(n["title"]) and not NON_ENGLISH_RE.search(n["title"]):
