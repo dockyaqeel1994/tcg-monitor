@@ -101,12 +101,6 @@
   "available": true,
   "url": "https://www.untappedpotentialtcg.co.za/product/koby-st08-004-non-foil-op-st08-004-nonfoil-nm-en-503229-starter-deck-8-m"
  },
- "https://www.untappedpotentialtcg.co.za/product/ms-father-s-day-eb05-044-foil-op-eb05-eb05-044-foil-nm-en-717461-extra-b": {
-  "title": "Ms. Father's Day - EB05-044 (Foil)",
-  "price": 4.0,
-  "available": true,
-  "url": "https://www.untappedpotentialtcg.co.za/product/ms-father-s-day-eb05-044-foil-op-eb05-eb05-044-foil-nm-en-717461-extra-b"
- },
  "https://www.untappedpotentialtcg.co.za/product/you-need-me-don-t-you-eb05-040-foil-op-eb05-eb05-040-foil-nm-en-722648-e": {
   "title": "You Need Me, Don't You?!! - EB05-040 (Foil)",
   "price": 4.0,
@@ -406,6 +400,12 @@
   "price": 3.5,
   "available": true,
   "url": "https://www.untappedpotentialtcg.co.za/product/monet-eb05-007-non-foil-op-eb05-eb05-007-nonfoil-nm-en-714391-extra-boos"
+ },
+ "https://www.untappedpotentialtcg.co.za/product/ms-father-s-day-eb05-044-foil-op-eb05-eb05-044-foil-nm-en-717461-extra-b": {
+  "title": "Ms. Father's Day - EB05-044 (Foil)",
+  "price": 3.5,
+  "available": true,
+  "url": "https://www.untappedpotentialtcg.co.za/product/ms-father-s-day-eb05-044-foil-op-eb05-eb05-044-foil-nm-en-717461-extra-b"
  },
  "https://www.untappedpotentialtcg.co.za/product/ms-monday-eb05-045-non-foil-op-eb05-eb05-045-nonfoil-nm-en-714393-extra-": {
   "title": "Ms. Monday - EB05-045 (Non-Foil)",
