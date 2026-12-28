@@ -73,13 +73,13 @@
  },
  "https://www.untappedpotentialtcg.co.za/product/shirahoshi-st08-006-non-foil-op-st08-006-nonfoil-nm-en-503234-starter-de": {
   "title": "Shirahoshi - ST08-006 (Non-Foil)",
-  "price": 10.0,
+  "price": 9.0,
   "available": true,
   "url": "https://www.untappedpotentialtcg.co.za/product/shirahoshi-st08-006-non-foil-op-st08-006-nonfoil-nm-en-503234-starter-de"
  },
  "https://www.untappedpotentialtcg.co.za/product/buckin-op08-051-non-foil-op-op08-051-nonfoil-nm-en-558079-two-legends-en": {
   "title": "Buckin - OP08-051 (Non-Foil)",
-  "price": 7.0,
+  "price": 8.0,
   "available": true,
   "url": "https://www.untappedpotentialtcg.co.za/product/buckin-op08-051-non-foil-op-op08-051-nonfoil-nm-en-558079-two-legends-en"
  },
@@ -94,6 +94,12 @@
   "price": 4.0,
   "available": true,
   "url": "https://www.untappedpotentialtcg.co.za/product/fight-and-die-with-me-eb05-009-foil-op-eb05-eb05-009-foil-nm-en-718687-e"
+ },
+ "https://www.untappedpotentialtcg.co.za/product/hibari-eb05-027-foil-op-eb05-eb05-027-foil-nm-en-716975-extra-booster-on": {
+  "title": "Hibari - EB05-027  (Foil)",
+  "price": 4.0,
+  "available": true,
+  "url": "https://www.untappedpotentialtcg.co.za/product/hibari-eb05-027-foil-op-eb05-eb05-027-foil-nm-en-716975-extra-booster-on"
  },
  "https://www.untappedpotentialtcg.co.za/product/koby-st08-004-non-foil-op-st08-004-nonfoil-nm-en-503229-starter-deck-8-m": {
   "title": "Koby - ST08-004 (Non-Foil)",
@@ -262,12 +268,6 @@
   "price": 3.5,
   "available": true,
   "url": "https://www.untappedpotentialtcg.co.za/product/hedgehog-stinger-eb05-048-foil-op-eb05-eb05-048-foil-nm-en-719768-extra-"
- },
- "https://www.untappedpotentialtcg.co.za/product/hibari-eb05-027-foil-op-eb05-eb05-027-foil-nm-en-716975-extra-booster-on": {
-  "title": "Hibari - EB05-027  (Foil)",
-  "price": 3.5,
-  "available": true,
-  "url": "https://www.untappedpotentialtcg.co.za/product/hibari-eb05-027-foil-op-eb05-eb05-027-foil-nm-en-716975-extra-booster-on"
  },
  "https://www.untappedpotentialtcg.co.za/product/hina-eb05-026-non-foil-op-eb05-eb05-026-nonfoil-nm-en-725855-extra-boost": {
   "title": "Hina - EB05-026 (Non-Foil)",
