@@ -73,13 +73,13 @@
  },
  "https://www.untappedpotentialtcg.co.za/product/shirahoshi-st08-006-non-foil-op-st08-006-nonfoil-nm-en-503234-starter-de": {
   "title": "Shirahoshi - ST08-006 (Non-Foil)",
-  "price": 9.0,
+  "price": 8.0,
   "available": true,
   "url": "https://www.untappedpotentialtcg.co.za/product/shirahoshi-st08-006-non-foil-op-st08-006-nonfoil-nm-en-503234-starter-de"
  },
  "https://www.untappedpotentialtcg.co.za/product/buckin-op08-051-non-foil-op-op08-051-nonfoil-nm-en-558079-two-legends-en": {
   "title": "Buckin - OP08-051 (Non-Foil)",
-  "price": 8.0,
+  "price": 7.0,
   "available": true,
   "url": "https://www.untappedpotentialtcg.co.za/product/buckin-op08-051-non-foil-op-op08-051-nonfoil-nm-en-558079-two-legends-en"
  },
@@ -106,6 +106,12 @@
   "price": 4.0,
   "available": true,
   "url": "https://www.untappedpotentialtcg.co.za/product/koby-st08-004-non-foil-op-st08-004-nonfoil-nm-en-503229-starter-deck-8-m"
+ },
+ "https://www.untappedpotentialtcg.co.za/product/vinsmoke-reiju-eb05-031-foil-op-eb05-eb05-031-foil-nm-en-721353-extra-bo": {
+  "title": "Vinsmoke Reiju - EB05-031 (Foil)",
+  "price": 4.0,
+  "available": true,
+  "url": "https://www.untappedpotentialtcg.co.za/product/vinsmoke-reiju-eb05-031-foil-op-eb05-eb05-031-foil-nm-en-721353-extra-bo"
  },
  "https://www.untappedpotentialtcg.co.za/product/you-need-me-don-t-you-eb05-040-foil-op-eb05-eb05-040-foil-nm-en-722648-e": {
   "title": "You Need Me, Don't You?!! - EB05-040 (Foil)",
@@ -550,12 +556,6 @@
   "price": 3.5,
   "available": true,
   "url": "https://www.untappedpotentialtcg.co.za/product/ulti-eb05-032-non-foil-op-eb05-eb05-032-nonfoil-nm-en-725857-extra-boost"
- },
- "https://www.untappedpotentialtcg.co.za/product/vinsmoke-reiju-eb05-031-foil-op-eb05-eb05-031-foil-nm-en-721353-extra-bo": {
-  "title": "Vinsmoke Reiju - EB05-031 (Foil)",
-  "price": 3.5,
-  "available": true,
-  "url": "https://www.untappedpotentialtcg.co.za/product/vinsmoke-reiju-eb05-031-foil-op-eb05-eb05-031-foil-nm-en-721353-extra-bo"
  },
  "https://www.untappedpotentialtcg.co.za/product/wang-zhi-op17-041-non-foil-op-op17-op17-041-nonfoil-nm-en-712612-the-wor": {
   "title": "Wang Zhi - OP17-041 (Non-Foil)",
