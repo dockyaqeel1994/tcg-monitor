@@ -1,10 +1,4 @@
 {
- "https://www.slidegaming.co.za/product/one-piece-card-game-gift-collection-one-piece-heroines-gc-2026/": {
-  "title": "One Piece Card Game \u2013 Gift Collection -ONE PIECE Heroines- [GC-2026]",
-  "price": 1695.0,
-  "available": true,
-  "url": "https://www.slidegaming.co.za/product/one-piece-card-game-gift-collection-one-piece-heroines-gc-2026/"
- },
  "https://www.slidegaming.co.za/product/one-piece-card-game-the-time-of-battle-booster-box-op-16/": {
   "title": "One Piece Card Game: The Time of Battle Booster Box [OP-16]",
   "price": 4125.0,
@@ -19,13 +13,13 @@
  },
  "https://www.slidegaming.co.za/product/one-piece-card-game-the-dominance-of-god-op-18-booster-pack/": {
   "title": "One Piece Card Game \u2013 The Dominance of God [OP-18] \u2013 Booster Pack",
-  "price": 175.0,
+  "price": 165.0,
   "available": true,
   "url": "https://www.slidegaming.co.za/product/one-piece-card-game-the-dominance-of-god-op-18-booster-pack/"
  },
  "https://www.slidegaming.co.za/product/one-piece-card-game-the-dominance-of-god-op-18-booster-box/": {
   "title": "One Piece Card Game \u2013 The Dominance of God [OP-18] \u2013 Booster Box",
-  "price": 4125.0,
+  "price": 3975.0,
   "available": true,
   "url": "https://www.slidegaming.co.za/product/one-piece-card-game-the-dominance-of-god-op-18-booster-box/"
  },
@@ -43,7 +37,7 @@
  },
  "https://www.slidegaming.co.za/product/one-piece-card-game-heroines-special-set/": {
   "title": "One Piece Card Game \u2013 Heroines Special Set",
-  "price": 4500.0,
+  "price": 3975.0,
   "available": true,
   "url": "https://www.slidegaming.co.za/product/one-piece-card-game-heroines-special-set/"
  },
