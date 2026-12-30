@@ -13,7 +13,7 @@
  },
  "https://www.untappedpotentialtcg.co.za/product/jewelry-bonney-eb05-001-super-rare-alternate-art-foil-op-eb05-eb05-001-f": {
   "title": "Jewelry Bonney - EB05-001 (Super Rare Alternate Art) (Foil)",
-  "price": 293.0,
+  "price": 294.0,
   "available": true,
   "url": "https://www.untappedpotentialtcg.co.za/product/jewelry-bonney-eb05-001-super-rare-alternate-art-foil-op-eb05-eb05-001-f"
  },
@@ -31,7 +31,7 @@
  },
  "https://www.untappedpotentialtcg.co.za/product/mr-2-bon-kurei-bentham-op14-091-foil-op-op14-op14-091-foil-nm-en-670639-": {
   "title": "Mr.2.Bon.Kurei (Bentham) - OP14-091 (Foil)",
-  "price": 178.0,
+  "price": 179.0,
   "available": true,
   "url": "https://www.untappedpotentialtcg.co.za/product/mr-2-bon-kurei-bentham-op14-091-foil-op-op14-op14-091-foil-nm-en-670639-"
  },
@@ -71,17 +71,17 @@
   "available": true,
   "url": "https://www.untappedpotentialtcg.co.za/product/uta-eb03-061-jp-foil-op-eb03-eb03-061-foil-nm-jp-heroines-edition-japane"
  },
- "https://www.untappedpotentialtcg.co.za/product/shirahoshi-st08-006-non-foil-op-st08-006-nonfoil-nm-en-503234-starter-de": {
-  "title": "Shirahoshi - ST08-006 (Non-Foil)",
-  "price": 8.0,
-  "available": true,
-  "url": "https://www.untappedpotentialtcg.co.za/product/shirahoshi-st08-006-non-foil-op-st08-006-nonfoil-nm-en-503234-starter-de"
- },
  "https://www.untappedpotentialtcg.co.za/product/buckin-op08-051-non-foil-op-op08-051-nonfoil-nm-en-558079-two-legends-en": {
   "title": "Buckin - OP08-051 (Non-Foil)",
-  "price": 7.0,
+  "price": 8.0,
   "available": true,
   "url": "https://www.untappedpotentialtcg.co.za/product/buckin-op08-051-non-foil-op-op08-051-nonfoil-nm-en-558079-two-legends-en"
+ },
+ "https://www.untappedpotentialtcg.co.za/product/shirahoshi-st08-006-non-foil-op-st08-006-nonfoil-nm-en-503234-starter-de": {
+  "title": "Shirahoshi - ST08-006 (Non-Foil)",
+  "price": 7.0,
+  "available": true,
+  "url": "https://www.untappedpotentialtcg.co.za/product/shirahoshi-st08-006-non-foil-op-st08-006-nonfoil-nm-en-503234-starter-de"
  },
  "https://www.untappedpotentialtcg.co.za/product/atmos-op08-040-non-foil-op-op08-040-nonfoil-nm-en-558067-two-legends-eng": {
   "title": "Atmos - OP08-040 (Non-Foil)",
@@ -106,6 +106,12 @@
   "price": 4.0,
   "available": true,
   "url": "https://www.untappedpotentialtcg.co.za/product/koby-st08-004-non-foil-op-st08-004-nonfoil-nm-en-503229-starter-deck-8-m"
+ },
+ "https://www.untappedpotentialtcg.co.za/product/perona-eb05-043-foil-op-eb05-eb05-043-foil-nm-en-721355-extra-booster-on": {
+  "title": "Perona - EB05-043 (Foil)",
+  "price": 4.0,
+  "available": true,
+  "url": "https://www.untappedpotentialtcg.co.za/product/perona-eb05-043-foil-op-eb05-eb05-043-foil-nm-en-721355-extra-booster-on"
  },
  "https://www.untappedpotentialtcg.co.za/product/vinsmoke-reiju-eb05-031-foil-op-eb05-eb05-031-foil-nm-en-721353-extra-bo": {
   "title": "Vinsmoke Reiju - EB05-031 (Foil)",
@@ -454,12 +460,6 @@
   "price": 3.5,
   "available": true,
   "url": "https://www.untappedpotentialtcg.co.za/product/pasia-eb05-003-non-foil-op-eb05-eb05-003-nonfoil-nm-en-725853-extra-boos"
- },
- "https://www.untappedpotentialtcg.co.za/product/perona-eb05-043-foil-op-eb05-eb05-043-foil-nm-en-721355-extra-booster-on": {
-  "title": "Perona - EB05-043 (Foil)",
-  "price": 3.5,
-  "available": true,
-  "url": "https://www.untappedpotentialtcg.co.za/product/perona-eb05-043-foil-op-eb05-eb05-043-foil-nm-en-721355-extra-booster-on"
  },
  "https://www.untappedpotentialtcg.co.za/product/pink-hornet-eb05-039-non-foil-op-eb05-eb05-039-nonfoil-nm-en-725859-extr": {
   "title": "Pink Hornet - EB05-039 (Non-Foil)",
