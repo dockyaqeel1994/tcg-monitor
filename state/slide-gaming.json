@@ -1,13 +1,7 @@
 {
- "https://www.slidegaming.co.za/product/one-piece-card-game-the-time-of-battle-booster-box-op-16/": {
-  "title": "One Piece Card Game: The Time of Battle Booster Box [OP-16]",
-  "price": 4125.0,
-  "available": true,
-  "url": "https://www.slidegaming.co.za/product/one-piece-card-game-the-time-of-battle-booster-box-op-16/"
- },
  "https://www.slidegaming.co.za/product/one-piece-x-heroines-bundle/": {
   "title": "One Piece x Heroines Bundle",
-  "price": 6500.0,
+  "price": 6125.0,
   "available": true,
   "url": "https://www.slidegaming.co.za/product/one-piece-x-heroines-bundle/"
  },
@@ -19,9 +13,15 @@
  },
  "https://www.slidegaming.co.za/product/one-piece-card-game-the-dominance-of-god-op-18-booster-box/": {
   "title": "One Piece Card Game \u2013 The Dominance of God [OP-18] \u2013 Booster Box",
-  "price": 3975.0,
+  "price": 3950.0,
   "available": true,
   "url": "https://www.slidegaming.co.za/product/one-piece-card-game-the-dominance-of-god-op-18-booster-box/"
+ },
+ "https://www.slidegaming.co.za/product/one-piece-card-game-the-time-of-battle-booster-box-op-16/": {
+  "title": "One Piece Card Game: The Time of Battle Booster Box [OP-16]",
+  "price": 4125.0,
+  "available": true,
+  "url": "https://www.slidegaming.co.za/product/one-piece-card-game-the-time-of-battle-booster-box-op-16/"
  },
  "https://www.slidegaming.co.za/product/one-piece-tcg-extra-booster-box-eb-05/": {
   "title": "One Piece TCG: Extra Booster Box (EB-05)",
